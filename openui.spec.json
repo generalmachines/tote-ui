@@ -1,0 +1,605 @@
+{
+  "$schema": "https://openui.com/schema/library-spec.json",
+  "name": "@machinecommerce/tote-ui",
+  "version": "0.1.0",
+  "root": "Answer",
+  "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "Answer": {
+        "$ref": "#/$defs/Answer"
+      },
+      "Row": {
+        "$ref": "#/$defs/Row"
+      },
+      "Section": {
+        "$ref": "#/$defs/Section"
+      },
+      "Lead": {
+        "$ref": "#/$defs/Lead"
+      },
+      "Note": {
+        "$ref": "#/$defs/Note"
+      },
+      "Suggestions": {
+        "$ref": "#/$defs/Suggestions"
+      },
+      "Pick": {
+        "$ref": "#/$defs/Pick"
+      },
+      "Options": {
+        "$ref": "#/$defs/Options"
+      },
+      "Gallery": {
+        "$ref": "#/$defs/Gallery"
+      },
+      "Compare": {
+        "$ref": "#/$defs/Compare"
+      },
+      "Specs": {
+        "$ref": "#/$defs/Specs"
+      },
+      "Table": {
+        "$ref": "#/$defs/Table"
+      },
+      "Spec": {
+        "$ref": "#/$defs/Spec"
+      },
+      "DealCheck": {
+        "$ref": "#/$defs/DealCheck"
+      },
+      "SizeGuide": {
+        "$ref": "#/$defs/SizeGuide"
+      },
+      "Policy": {
+        "$ref": "#/$defs/Policy"
+      },
+      "SeatMap": {
+        "$ref": "#/$defs/SeatMap"
+      },
+      "Slots": {
+        "$ref": "#/$defs/Slots"
+      }
+    },
+    "required": [
+      "Answer",
+      "Row",
+      "Section",
+      "Lead",
+      "Note",
+      "Suggestions",
+      "Pick",
+      "Options",
+      "Gallery",
+      "Compare",
+      "Specs",
+      "Table",
+      "Spec",
+      "DealCheck",
+      "SizeGuide",
+      "Policy",
+      "SeatMap",
+      "Slots"
+    ],
+    "additionalProperties": false,
+    "$defs": {
+      "Answer": {
+        "type": "object",
+        "properties": {
+          "children": {
+            "type": "array",
+            "items": {
+              "anyOf": [
+                {
+                  "anyOf": [
+                    {
+                      "$ref": "#/$defs/Lead"
+                    },
+                    {
+                      "$ref": "#/$defs/Note"
+                    },
+                    {
+                      "$ref": "#/$defs/Pick"
+                    },
+                    {
+                      "$ref": "#/$defs/Options"
+                    },
+                    {
+                      "$ref": "#/$defs/Gallery"
+                    },
+                    {
+                      "$ref": "#/$defs/Compare"
+                    },
+                    {
+                      "$ref": "#/$defs/Specs"
+                    },
+                    {
+                      "$ref": "#/$defs/Table"
+                    },
+                    {
+                      "$ref": "#/$defs/DealCheck"
+                    },
+                    {
+                      "$ref": "#/$defs/SizeGuide"
+                    },
+                    {
+                      "$ref": "#/$defs/Policy"
+                    },
+                    {
+                      "$ref": "#/$defs/SeatMap"
+                    },
+                    {
+                      "$ref": "#/$defs/Slots"
+                    },
+                    {
+                      "$ref": "#/$defs/Suggestions"
+                    }
+                  ]
+                },
+                {
+                  "$ref": "#/$defs/Row"
+                },
+                {
+                  "$ref": "#/$defs/Section"
+                }
+              ]
+            }
+          }
+        },
+        "required": [
+          "children"
+        ],
+        "additionalProperties": false,
+        "description": "Root container of every commerce generative UI reply."
+      },
+      "Lead": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "text"
+        ],
+        "additionalProperties": false,
+        "description": "Short editorial headline framing the answer. Never write prices."
+      },
+      "Note": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "string"
+          },
+          "tone": {
+            "type": "string",
+            "enum": [
+              "info",
+              "good",
+              "warn"
+            ]
+          }
+        },
+        "required": [
+          "text"
+        ],
+        "additionalProperties": false,
+        "description": "One sentence of advice or trade-off caveat (\"good\" for win, \"warn\" for caveat). Never write prices."
+      },
+      "Pick": {
+        "type": "object",
+        "properties": {
+          "productId": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          },
+          "highlights": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "productId",
+          "reason"
+        ],
+        "additionalProperties": false,
+        "description": "Hero recommendation card hydrated from productId (photo, live price, rating, deal verdict, variant pills, Buy CTA). reason: under 18 words, zero prices. highlights: up to 4 attribute keys."
+      },
+      "Options": {
+        "type": "object",
+        "properties": {
+          "productIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "title": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "productIds"
+        ],
+        "additionalProperties": false,
+        "description": "Compact expandable list of 2 to 6 alternative products. Tapping a row opens its variant pills and Buy CTA."
+      },
+      "Gallery": {
+        "type": "object",
+        "properties": {
+          "productIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "title": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "productIds"
+        ],
+        "additionalProperties": false,
+        "description": "Visual photo grid for 2 to 8 offerings chosen by eye (apparel, cinema, lifestyle, decor)."
+      },
+      "Compare": {
+        "type": "object",
+        "properties": {
+          "productIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "rows": {
+            "type": "array",
+            "items": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/Spec"
+                },
+                {
+                  "type": "string"
+                }
+              ]
+            }
+          },
+          "pickId": {
+            "type": "string"
+          },
+          "verdict": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "productIds"
+        ],
+        "additionalProperties": false,
+        "description": "Side-by-side visual comparison of 2 to 4 products with photos, ratings, deal verdicts, spec bars/swatches/chips, and Buy CTAs. verdict: one trade-off sentence with zero prices."
+      },
+      "Spec": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "label": {
+            "type": "string"
+          },
+          "show": {
+            "type": "string",
+            "enum": [
+              "text",
+              "bar",
+              "stars",
+              "chips",
+              "swatch",
+              "check"
+            ]
+          },
+          "better": {
+            "type": "string",
+            "enum": [
+              "high",
+              "low"
+            ]
+          }
+        },
+        "required": [
+          "key"
+        ],
+        "additionalProperties": false,
+        "description": "One attribute row by exact key from merchant facts (or \"price\" / \"options\"). Values are read live from facts. show: \"bar\" | \"stars\" | \"swatch\" | \"chips\" | \"check\" | \"text\". better: \"high\" | \"low\" marks the winner."
+      },
+      "Specs": {
+        "type": "object",
+        "properties": {
+          "productId": {
+            "type": "string"
+          },
+          "rows": {
+            "type": "array",
+            "items": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/Spec"
+                },
+                {
+                  "type": "string"
+                }
+              ]
+            }
+          },
+          "title": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "productId"
+        ],
+        "additionalProperties": false,
+        "description": "Single-product spec sheet with headline KPI figures and structured spec rows."
+      },
+      "Table": {
+        "type": "object",
+        "properties": {
+          "productIds": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "columns": {
+            "type": "array",
+            "items": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/Spec"
+                },
+                {
+                  "type": "string"
+                }
+              ]
+            }
+          },
+          "title": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "productIds"
+        ],
+        "additionalProperties": false,
+        "description": "Sortable multi-product catalog table for 3+ items with thumbnails, bars, stars, and live prices."
+      },
+      "DealCheck": {
+        "type": "object",
+        "properties": {
+          "productId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "productId"
+        ],
+        "additionalProperties": false,
+        "description": "90-day price range meter, DealScore gauge, drop %, and honest verdict badge (Lowest price / Fair price / Fake sale) read from product facts."
+      },
+      "SizeGuide": {
+        "type": "object",
+        "properties": {
+          "chartId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "chartId"
+        ],
+        "additionalProperties": false,
+        "description": "Interactive size chart & measurement advisor hydrated from facts.sizes[chartId]."
+      },
+      "Policy": {
+        "type": "object",
+        "properties": {
+          "policyId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "policyId"
+        ],
+        "additionalProperties": false,
+        "description": "Grounded store return/shipping/warranty policy card with source citations hydrated from facts.policies[policyId]."
+      },
+      "SeatMap": {
+        "type": "object",
+        "properties": {
+          "productId": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "productId"
+        ],
+        "additionalProperties": false,
+        "description": "Interactive live seat map for ticketed events hydrated from facts.seats[productId]. Never invent seat numbers."
+      },
+      "Slots": {
+        "type": "object",
+        "properties": {
+          "productId": {
+            "type": "string"
+          },
+          "party": {
+            "type": "number"
+          },
+          "date": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "productId"
+        ],
+        "additionalProperties": false,
+        "description": "Interactive bookable days & time slots for restaurants, salons, or rooms hydrated from facts.slots[productId]. Never write times yourself."
+      },
+      "Suggestions": {
+        "type": "object",
+        "properties": {
+          "labels": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "labels"
+        ],
+        "additionalProperties": false,
+        "description": "2 to 4 short follow-up prompts the shopper can tap."
+      },
+      "Row": {
+        "type": "object",
+        "properties": {
+          "children": {
+            "type": "array",
+            "items": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/Lead"
+                },
+                {
+                  "$ref": "#/$defs/Note"
+                },
+                {
+                  "$ref": "#/$defs/Pick"
+                },
+                {
+                  "$ref": "#/$defs/Options"
+                },
+                {
+                  "$ref": "#/$defs/Gallery"
+                },
+                {
+                  "$ref": "#/$defs/Compare"
+                },
+                {
+                  "$ref": "#/$defs/Specs"
+                },
+                {
+                  "$ref": "#/$defs/Table"
+                },
+                {
+                  "$ref": "#/$defs/DealCheck"
+                },
+                {
+                  "$ref": "#/$defs/SizeGuide"
+                },
+                {
+                  "$ref": "#/$defs/Policy"
+                },
+                {
+                  "$ref": "#/$defs/SeatMap"
+                },
+                {
+                  "$ref": "#/$defs/Slots"
+                },
+                {
+                  "$ref": "#/$defs/Suggestions"
+                }
+              ]
+            }
+          }
+        },
+        "required": [
+          "children"
+        ],
+        "additionalProperties": false,
+        "description": "Places 2 or 3 blocks side by side on wide screens (stacks on mobile), e.g., Pick beside Specs or DealCheck."
+      },
+      "Section": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "children": {
+            "type": "array",
+            "items": {
+              "anyOf": [
+                {
+                  "anyOf": [
+                    {
+                      "$ref": "#/$defs/Lead"
+                    },
+                    {
+                      "$ref": "#/$defs/Note"
+                    },
+                    {
+                      "$ref": "#/$defs/Pick"
+                    },
+                    {
+                      "$ref": "#/$defs/Options"
+                    },
+                    {
+                      "$ref": "#/$defs/Gallery"
+                    },
+                    {
+                      "$ref": "#/$defs/Compare"
+                    },
+                    {
+                      "$ref": "#/$defs/Specs"
+                    },
+                    {
+                      "$ref": "#/$defs/Table"
+                    },
+                    {
+                      "$ref": "#/$defs/DealCheck"
+                    },
+                    {
+                      "$ref": "#/$defs/SizeGuide"
+                    },
+                    {
+                      "$ref": "#/$defs/Policy"
+                    },
+                    {
+                      "$ref": "#/$defs/SeatMap"
+                    },
+                    {
+                      "$ref": "#/$defs/Slots"
+                    },
+                    {
+                      "$ref": "#/$defs/Suggestions"
+                    }
+                  ]
+                },
+                {
+                  "$ref": "#/$defs/Row"
+                }
+              ]
+            }
+          }
+        },
+        "required": [
+          "title",
+          "children"
+        ],
+        "additionalProperties": false,
+        "description": "Titled vertical group of blocks to organize a multi-part shopping answer."
+      }
+    }
+  }
+}

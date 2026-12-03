@@ -1,0 +1,546 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "tote-ui",
+  "homepage": "https://github.com/generalmachines/tote-ui",
+  "items": [
+    {
+      "name": "product-pick",
+      "type": "registry:component",
+      "title": "Product Pick",
+      "description": "Fact-grounded hero product recommendation card with photo, live price, star rating & review snippet, deal badge, selectable variant/size pills, Buy/Checkout CTA, and optional Dev facts inspector.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/product-pick.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/product-pick.tsx"
+        },
+        {
+          "path": "src/components/deal-gauge.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/deal-gauge.tsx"
+        },
+        {
+          "path": "src/components/primitives.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/primitives.tsx"
+        },
+        {
+          "path": "src/types/commerce.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/types/commerce.ts"
+        },
+        {
+          "path": "src/lib/format.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/lib/format.ts"
+        },
+        {
+          "path": "src/lib/values.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/lib/values.ts"
+        },
+        {
+          "path": "src/styles/tote-ui.css",
+          "type": "registry:style",
+          "target": "components/tote-ui/styles/tote-ui.css"
+        }
+      ]
+    },
+    {
+      "name": "compare-matrix",
+      "type": "registry:component",
+      "title": "Visual Compare Matrix",
+      "description": "Multi-product side-by-side comparison matrix with photos, live prices, star ratings, deal verdicts, visual spec bars/swatches/chips/checks, winner column highlight, variant pills, and Buy CTAs.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/visual-compare-matrix.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/visual-compare-matrix.tsx"
+        },
+        {
+          "path": "src/components/deal-gauge.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/deal-gauge.tsx"
+        },
+        {
+          "path": "src/components/primitives.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/primitives.tsx"
+        },
+        {
+          "path": "src/types/commerce.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/types/commerce.ts"
+        },
+        {
+          "path": "src/lib/format.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/lib/format.ts"
+        },
+        {
+          "path": "src/lib/values.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/lib/values.ts"
+        },
+        {
+          "path": "src/styles/tote-ui.css",
+          "type": "registry:style",
+          "target": "components/tote-ui/styles/tote-ui.css"
+        }
+      ]
+    },
+    {
+      "name": "deal-gauge",
+      "type": "registry:component",
+      "title": "Deal Gauge",
+      "description": "Unified 0-100 DealScore semicircle SVG gauge and 90-day price range meter with drop % badge, honest verdict badge (Lowest price / Fair price / Fake sale), and sourced reason line.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/deal-gauge.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/deal-gauge.tsx"
+        },
+        {
+          "path": "src/types/commerce.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/types/commerce.ts"
+        },
+        {
+          "path": "src/lib/format.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/lib/format.ts"
+        },
+        {
+          "path": "src/styles/tote-ui.css",
+          "type": "registry:style",
+          "target": "components/tote-ui/styles/tote-ui.css"
+        }
+      ]
+    },
+    {
+      "name": "spec-sheet",
+      "type": "registry:component",
+      "title": "Spec Sheet",
+      "description": "Single-product technical spec sheet with headline numeric KPI stat tiles, structured spec rows (bars, swatches, chips, checks, stars), and grounded Buy bar.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/spec-sheet.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/spec-sheet.tsx"
+        },
+        {
+          "path": "src/components/primitives.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/primitives.tsx"
+        },
+        {
+          "path": "src/types/commerce.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/types/commerce.ts"
+        },
+        {
+          "path": "src/lib/format.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/lib/format.ts"
+        },
+        {
+          "path": "src/lib/values.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/lib/values.ts"
+        },
+        {
+          "path": "src/styles/tote-ui.css",
+          "type": "registry:style",
+          "target": "components/tote-ui/styles/tote-ui.css"
+        }
+      ]
+    },
+    {
+      "name": "catalog-table",
+      "type": "registry:component",
+      "title": "Catalog Table",
+      "description": "Sortable multi-product catalog table with thumbnails, live prices, rating stars, bar columns, and Buy/View actions.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/catalog-table.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/catalog-table.tsx"
+        },
+        {
+          "path": "src/components/primitives.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/primitives.tsx"
+        },
+        {
+          "path": "src/types/commerce.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/types/commerce.ts"
+        },
+        {
+          "path": "src/lib/format.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/lib/format.ts"
+        },
+        {
+          "path": "src/lib/values.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/lib/values.ts"
+        },
+        {
+          "path": "src/styles/tote-ui.css",
+          "type": "registry:style",
+          "target": "components/tote-ui/styles/tote-ui.css"
+        }
+      ]
+    },
+    {
+      "name": "gallery-grid",
+      "type": "registry:component",
+      "title": "Gallery Grid",
+      "description": "Visual editorial photo grid for apparel, cinema, and lifestyle with inline expandable detail drawer and variant selector.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/gallery-grid.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/gallery-grid.tsx"
+        },
+        {
+          "path": "src/components/primitives.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/primitives.tsx"
+        },
+        {
+          "path": "src/types/commerce.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/types/commerce.ts"
+        },
+        {
+          "path": "src/lib/format.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/lib/format.ts"
+        },
+        {
+          "path": "src/lib/values.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/lib/values.ts"
+        },
+        {
+          "path": "src/styles/tote-ui.css",
+          "type": "registry:style",
+          "target": "components/tote-ui/styles/tote-ui.css"
+        }
+      ]
+    },
+    {
+      "name": "size-advisor",
+      "type": "registry:component",
+      "title": "Size Advisor",
+      "description": "Interactive measurement table with highlighted recommended size column, quick measurement chips, handoff permalink, and store source citation.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/size-advisor.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/size-advisor.tsx"
+        },
+        {
+          "path": "src/components/primitives.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/primitives.tsx"
+        },
+        {
+          "path": "src/types/commerce.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/types/commerce.ts"
+        },
+        {
+          "path": "src/lib/format.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/lib/format.ts"
+        },
+        {
+          "path": "src/lib/values.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/lib/values.ts"
+        },
+        {
+          "path": "src/styles/tote-ui.css",
+          "type": "registry:style",
+          "target": "components/tote-ui/styles/tote-ui.css"
+        }
+      ]
+    },
+    {
+      "name": "seat-map",
+      "type": "registry:component",
+      "title": "Seat Map & Hold Timer",
+      "description": "Interactive venue/cinema seat map with tier color coding, max-per-order enforcement, live total, and SeatHoldCard countdown timer.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/seat-map.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/seat-map.tsx"
+        },
+        {
+          "path": "src/types/commerce.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/types/commerce.ts"
+        },
+        {
+          "path": "src/lib/format.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/lib/format.ts"
+        },
+        {
+          "path": "src/styles/tote-ui.css",
+          "type": "registry:style",
+          "target": "components/tote-ui/styles/tote-ui.css"
+        }
+      ]
+    },
+    {
+      "name": "time-slots",
+      "type": "registry:component",
+      "title": "Time Slots & Booking Receipt",
+      "description": "Interactive restaurant/service reservation picker with party stepper, day tabs, time slot pills, email+consent form, and BookingReceipt card.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/time-slots.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/time-slots.tsx"
+        },
+        {
+          "path": "src/types/commerce.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/types/commerce.ts"
+        },
+        {
+          "path": "src/lib/format.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/lib/format.ts"
+        },
+        {
+          "path": "src/styles/tote-ui.css",
+          "type": "registry:style",
+          "target": "components/tote-ui/styles/tote-ui.css"
+        }
+      ]
+    },
+    {
+      "name": "checkout-handoff",
+      "type": "registry:component",
+      "title": "Checkout Confirm, Handoff & Receipt",
+      "description": "Deterministic checkout cards for Shopify cart permalinks and UCP checkout sessions, with price-change alerts, Consumer vs Dev payload view, and OrderReceipt.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/checkout.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/checkout.tsx"
+        },
+        {
+          "path": "src/types/commerce.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/types/commerce.ts"
+        },
+        {
+          "path": "src/lib/format.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/lib/format.ts"
+        },
+        {
+          "path": "src/styles/tote-ui.css",
+          "type": "registry:style",
+          "target": "components/tote-ui/styles/tote-ui.css"
+        }
+      ]
+    },
+    {
+      "name": "policy-citation",
+      "type": "registry:component",
+      "title": "Policy Citation",
+      "description": "Store return, shipping, and warranty policy card with condition badges, verbatim store quotes, unknown-fact disclosures, and clickable source citations.",
+      "dependencies": [],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/policy-citation.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/policy-citation.tsx"
+        },
+        {
+          "path": "src/components/primitives.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/primitives.tsx"
+        },
+        {
+          "path": "src/types/commerce.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/types/commerce.ts"
+        },
+        {
+          "path": "src/lib/format.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/lib/format.ts"
+        },
+        {
+          "path": "src/lib/values.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/lib/values.ts"
+        },
+        {
+          "path": "src/styles/tote-ui.css",
+          "type": "registry:style",
+          "target": "components/tote-ui/styles/tote-ui.css"
+        }
+      ]
+    },
+    {
+      "name": "openui-commerce",
+      "type": "registry:component",
+      "title": "OpenUI Lang Commerce Suite",
+      "description": "Complete fact-grounded Commerce Generative UI suite for OpenUI Lang (@openuidev/react-lang + @openuidev/lang-core) with brand token presets, all commerce cards, renderer, prompt generator, and anti-hallucination validator.",
+      "dependencies": [
+        "@openuidev/lang-core",
+        "@openuidev/react-lang",
+        "zod"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/openui/library.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/openui/library.tsx"
+        },
+        {
+          "path": "src/openui/renderer.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/openui/renderer.tsx"
+        },
+        {
+          "path": "src/openui/program.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/openui/program.ts"
+        },
+        {
+          "path": "src/openui/index.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/openui/index.ts"
+        },
+        {
+          "path": "src/components/product-pick.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/product-pick.tsx"
+        },
+        {
+          "path": "src/components/visual-compare-matrix.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/visual-compare-matrix.tsx"
+        },
+        {
+          "path": "src/components/deal-gauge.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/deal-gauge.tsx"
+        },
+        {
+          "path": "src/components/spec-sheet.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/spec-sheet.tsx"
+        },
+        {
+          "path": "src/components/catalog-table.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/catalog-table.tsx"
+        },
+        {
+          "path": "src/components/gallery-grid.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/gallery-grid.tsx"
+        },
+        {
+          "path": "src/components/size-advisor.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/size-advisor.tsx"
+        },
+        {
+          "path": "src/components/policy-citation.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/policy-citation.tsx"
+        },
+        {
+          "path": "src/components/seat-map.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/seat-map.tsx"
+        },
+        {
+          "path": "src/components/time-slots.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/time-slots.tsx"
+        },
+        {
+          "path": "src/components/checkout.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/checkout.tsx"
+        },
+        {
+          "path": "src/components/follow-up-chips.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/follow-up-chips.tsx"
+        },
+        {
+          "path": "src/components/primitives.tsx",
+          "type": "registry:component",
+          "target": "components/tote-ui/components/primitives.tsx"
+        },
+        {
+          "path": "src/context/commerce-context.tsx",
+          "type": "registry:lib",
+          "target": "components/tote-ui/context/commerce-context.tsx"
+        },
+        {
+          "path": "src/theme/brand.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/theme/brand.ts"
+        },
+        {
+          "path": "src/types/commerce.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/types/commerce.ts"
+        },
+        {
+          "path": "src/lib/format.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/lib/format.ts"
+        },
+        {
+          "path": "src/lib/values.ts",
+          "type": "registry:lib",
+          "target": "components/tote-ui/lib/values.ts"
+        },
+        {
+          "path": "src/styles/tote-ui.css",
+          "type": "registry:style",
+          "target": "components/tote-ui/styles/tote-ui.css"
+        }
+      ]
+    }
+  ]
+}
