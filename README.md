@@ -6,6 +6,9 @@
 
 `tote-ui` unifies Tote's commerce UI primitives across **Tote Tools (OpenUI Lang)**, **Tote Storefront**, **Tote MCP**, and **Tote Consumer** into one standalone, brand-changeable, zero-hallucination React library + shadcn v2 registry.
 
+
+[![tote-ui playground at tote.machinecommerce.co/ui](docs/screenshot.png)](https://tote.machinecommerce.co/ui)
+
 ---
 
 ## Why Fact-Grounded Generative UI for Commerce?
