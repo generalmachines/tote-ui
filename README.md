@@ -33,32 +33,39 @@ With `@machinecommerce/tote-ui` + [OpenUI Lang](https://openui.com):
 
 ## Quick Start
 
-### Install via npm / pnpm
+`@machinecommerce/tote-ui` is not published to npm yet. Install the components you need from the shadcn registry, or build the package from source.
+
+### Install components with the shadcn CLI
+
+Each component is a self-contained shadcn registry item. The files are copied into `components/tote-ui/` in your project, so you own the code.
 
 ```bash
-pnpm add @machinecommerce/tote-ui @openuidev/react-lang @openuidev/lang-core zod
+# Individual components
+npx shadcn@latest add https://tote.machinecommerce.co/r/product-pick.json
+npx shadcn@latest add https://tote.machinecommerce.co/r/compare-matrix.json
+npx shadcn@latest add https://tote.machinecommerce.co/r/deal-gauge.json
+npx shadcn@latest add https://tote.machinecommerce.co/r/size-advisor.json
+npx shadcn@latest add https://tote.machinecommerce.co/r/checkout-handoff.json
+
+# The full OpenUI Lang commerce set
+npx shadcn@latest add https://tote.machinecommerce.co/r/openui-commerce.json
 ```
 
-Import the stylesheet once in your app:
+After a shadcn install, import from your local path (for example `@/components/tote-ui`) instead of `@machinecommerce/tote-ui` in the examples below.
+
+### Build from source
+
+```bash
+git clone https://github.com/generalmachines/tote-ui.git
+cd tote-ui
+pnpm install
+pnpm run build   # writes dist/, openui.spec.json, registry.json and public/r/*.json
+```
+
+Then add it to your app with a local path, for example `pnpm add ../tote-ui`, and import the stylesheet once:
 
 ```tsx
 import "@machinecommerce/tote-ui/styles.css";
-```
-
-### Or install individual components via shadcn CLI
-
-Every component is published as a self-contained **shadcn v2 registry** item (no workspace lock-in):
-
-```bash
-# Install individual commerce components
-npx shadcn@latest add https://tote-shop.lakshyadhariwal9.workers.dev/r/product-pick.json
-npx shadcn@latest add https://tote-shop.lakshyadhariwal9.workers.dev/r/compare-matrix.json
-npx shadcn@latest add https://tote-shop.lakshyadhariwal9.workers.dev/r/deal-gauge.json
-npx shadcn@latest add https://tote-shop.lakshyadhariwal9.workers.dev/r/size-advisor.json
-npx shadcn@latest add https://tote-shop.lakshyadhariwal9.workers.dev/r/checkout-handoff.json
-
-# Or install the full OpenUI Lang Commerce Suite
-npx shadcn@latest add https://tote-shop.lakshyadhariwal9.workers.dev/r/openui-commerce.json
 ```
 
 ---
