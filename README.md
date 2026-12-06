@@ -1,17 +1,21 @@
-# `@machinecommerce/tote-ui`
+# tote-ui
 
-**Fact-grounded Commerce Generative UI for OpenUI Lang, shadcn/ui, and React.**
+Open-source commerce UI components for AI chat, by Machine Commerce.
+**Live playground:** [tote.machinecommerce.co/ui](https://tote.machinecommerce.co/ui) · **License:** [MIT](./LICENSE) · **Package name:** `@machinecommerce/tote-ui`
 
-> **The LLM composes the layout. Merchant facts supply every price, variant, rating, deal history, size chart, policy, seat, and booking slot.**
+## What it is
 
-`tote-ui` unifies Tote's commerce UI primitives across **Tote Tools (OpenUI Lang)**, **Tote Storefront**, **Tote MCP**, and **Tote Consumer** into one standalone, brand-changeable, zero-hallucination React library + shadcn v2 registry.
+tote-ui is a set of React components for showing shopping answers inside an AI chat: product picks, side-by-side comparisons, catalog tables, deal checks, spec sheets, size advice, seat and time-slot pickers, store policies and checkout handoff.
 
+The model decides which components to show and which product IDs to reference. Prices, stock, variants, ratings and links come from your tool results (the `facts` you pass in), not from the model. If the model references a product ID that isn't in `facts`, the OpenUI renderer shows a "missing" placeholder instead of an invented value.
+
+Colors, fonts, corner radius and density are set with CSS variables, so the components can match your brand. You can drive them with [OpenUI Lang](https://openui.com), install them as shadcn registry items, or use them as plain React components.
 
 [![tote-ui playground at tote.machinecommerce.co/ui](docs/screenshot.png)](https://tote.machinecommerce.co/ui)
 
 ---
 
-## Why Fact-Grounded Generative UI for Commerce?
+## Why keep facts out of the model's output?
 
 In commerce, an LLM should have complete creative freedom over **composition**—deciding whether to show a hero `Pick`, a visual `Compare` matrix with battery bars, an editorial `Gallery`, a `DealCheck` 90-day range meter, a `SizeGuide`, or a live `SeatMap`.
 
@@ -30,7 +34,7 @@ With `@machinecommerce/tote-ui` + [OpenUI Lang](https://openui.com):
    ], "aero-5", "Aero 5 lasts longer; Lumen X is lighter.")
    next = Suggestions(["Show Aero 5 full specs", "Check 90-day price history"])
    ```
-3. `<ToteOpenUIRenderer />` hydrates every price, variant pill, photo, rating, deal gauge, and CTA straight from `facts`. Any unknown ID safely renders a missing-fact fallback instead of a hallucination, and `validateOpenUIProgram()` flags any price literal or unknown ID before it hits the user.
+3. `<ToteOpenUIRenderer />` hydrates every price, variant pill, photo, rating, deal gauge, and CTA straight from `facts`. An unknown ID renders a missing-fact fallback instead of an invented value, and `validateOpenUIProgram()` flags price literals and unknown IDs in the model's output so you can block them before they reach the user.
 
 ---
 
@@ -121,9 +125,9 @@ A machine-readable OpenUI library schema is also exported via `generateOpenUISpe
 
 ---
 
-## Brand-Changeable Token System
+## Brand theming
 
-One line swaps the entire look & feel with **automatic WCAG AA foreground contrast calculation** (`--tote-accent-ink` automatically picks `#ffffff` or `#0a1b33` to guarantee >= 4.5:1 contrast).
+One theme object sets the look. `--tote-accent-ink` is picked automatically: white if it reaches 4.5:1 contrast on the accent, otherwise whichever of `#ffffff` or `#0a1b33` has more contrast.
 
 ### 6 Built-In Presets
 
